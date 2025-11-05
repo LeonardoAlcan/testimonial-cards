@@ -1,0 +1,246 @@
+body {
+    font-family: "Inconsolata", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #004bff;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 720px;
+}
+
+.testimonials {
+    background-color: #004bff;
+}
+
+.top-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.testimonial-content {
+    background-color: #fff;
+    color: #1d1d1d;
+    border-radius: 25px;
+    padding: 5px 25px;
+    width: 350px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.testimonials.light {
+    border: 2px solid #0e2d75;
+    border-radius: 25px;
+    height: 280px;
+    background-color: #fff;
+    box-shadow: 0 0px 8px rgba(0, 0, 0, 0.3);
+}
+
+.testimonials.light .testimonial-content,
+.testimonial-content.light {
+    background-color: #fff;
+    color: #1d1d1d;
+}
+
+.testimonial-content::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 55px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #fff;
+}
+
+.testimonials.light .testimonial-content::before {
+    content: '';
+    position: absolute;
+    bottom: -11px;
+    left: 54px;
+    width: 0;
+    height: 0;
+    border-left: 11px solid transparent;
+    border-right: 11px solid transparent;
+    border-top: 11px solid transparent;
+    z-index: 1;
+}
+
+.testimonials.light .testimonial-content::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 55px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #fff;
+    z-index: 2;
+}
+
+.testimonial-user img {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 125px;
+    height: auto;
+    margin-left: 15px;
+    box-shadow: 0 0px 8px rgba(0, 0, 0, 0.3);
+}
+
+.testimonial-user {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 10px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.user-info.light {
+    color: #1d1d1d;
+}
+
+.user-info h4 {
+    margin-bottom: 5px;
+}
+
+.user-info p {
+    margin-top: 5px;
+}
+
+/* Testimonial 3 */
+.testimonials.third {
+    width: 824px;
+}
+
+.testimonial-wrapper {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+.profile-pic {
+    border-radius: 25px;
+    width: 158px;
+    height: auto;
+    margin-right: 10px;
+    z-index: 2;
+}
+
+.testimonial-bubble {
+    background: linear-gradient(to bottom, #ef7a1b, #f89340);
+    color: #fff;
+    border-radius: 25px;
+    padding: 15px 25px;
+    height: 128px;
+    flex: 1;
+    position: relative;
+    z-index: 1;
+    box-shadow: 5px 5px 1px rgba(0, 0, 0, 0.1);
+}
+
+.stars {
+    color: #ffd700;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.testimonial-bubble h4 {
+    margin: 0 0 2px 0;
+    font-size: 18px;
+}
+
+.testimonial-bubble p:first-of-type {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.testimonial-bubble p:last-of-type {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Testimonial 4 */
+.testimonials.fourth {
+    width: 782px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 20px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonials.fourth .testimonial-content.light {
+    border: none;
+    margin-bottom: 20px;
+    padding: 20px;
+    width: 80%;
+    text-align: center;
+}
+
+.testimonials.fourth p {
+    font-size: 18px;
+}
+
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 10px;
+}
+
+.arrow {
+    font-size: 24px;
+    color: #000;
+    font-weight: bold;
+}
+
+.carousel-profile {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+#profile-1, #profile-3 {
+    opacity: 50%;
+}
+
+.user-name {
+    text-align: center;
+}
+
+.user-name h4 {
+    margin: 0;
+    font-size: 18px;
+    color: #1d1d1d;
+}
+
+/* Remover seta testimonial 4 */
+.testimonials.fourth .testimonial-content.light::before,
+.testimonials.fourth .testimonial-content.light::after {
+    content: none;
+}
